@@ -20,7 +20,8 @@ def view_books():
             book_number+=1
 def add_book():
     title = input("Enter book title: ")
-    books.append(title)
+    record = {"title": title, "read": True}
+    books.append(record)
     print(f"{title} added successfully!!")
 
 while True:
